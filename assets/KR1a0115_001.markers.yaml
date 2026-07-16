@@ -74,6 +74,7 @@ markers:
   - {type: line-break, offset: 155, content: '', id: KR1a0115_WYG_001-1b05}
   - {type: 'kr:non-cjk', offset: 155, content: ䷀, id: KR1a0115_krp_001-bkkkrnonc1}
   - {type: punctuation, offset: 155, content: (, id: KR1a0115_krp_001-bkkpn1}
+  - {type: voice, offset: 155, length: 4, name: note, id: n1}
   - {type: punctuation, offset: 157, content: /, id: KR1a0115_krp_001-bkkpn2}
   - {type: punctuation, offset: 159, content: ), id: KR1a0115_krp_001-bkkpn3}
   - {type: 'kr:newline', offset: 159, content: '
@@ -1479,6 +1480,7 @@ markers:
   - {type: line-break, offset: 3910, content: '', id: KR1a0115_WYG_001-17a01}
   - {type: 'kr:non-cjk', offset: 3910, content: ䷁, id: KR1a0115_krp_001-bkkkrnonc2}
   - {type: punctuation, offset: 3910, content: (, id: KR1a0115_krp_001-bkkpn4}
+  - {type: voice, offset: 3910, length: 4, name: note, id: n2}
   - {type: punctuation, offset: 3912, content: /, id: KR1a0115_krp_001-bkkpn5}
   - {type: punctuation, offset: 3914, content: ), id: KR1a0115_krp_001-bkkpn6}
   - {type: 'kr:newline', offset: 3914, content: '
@@ -2313,6 +2315,7 @@ markers:
   - {type: line-break, offset: 6111, content: '', id: KR1a0115_WYG_001-25b03}
   - {type: 'kr:non-cjk', offset: 6111, content: ䷂, id: KR1a0115_krp_001-bkkkrnonc3}
   - {type: punctuation, offset: 6111, content: (, id: KR1a0115_krp_001-bkkpn7}
+  - {type: voice, offset: 6111, length: 4, name: note, id: n3}
   - {type: punctuation, offset: 6113, content: /, id: KR1a0115_krp_001-bkkpn8}
   - {type: punctuation, offset: 6115, content: ), id: KR1a0115_krp_001-bkkpn9}
   - {type: 'kr:newline', offset: 6115, content: '
@@ -2719,6 +2722,7 @@ markers:
   - {type: line-break, offset: 7196, content: '', id: KR1a0115_WYG_001-30a01}
   - {type: 'kr:non-cjk', offset: 7196, content: ䷃, id: KR1a0115_krp_001-bkkkrnonc4}
   - {type: punctuation, offset: 7196, content: (, id: KR1a0115_krp_001-bkkpn10}
+  - {type: voice, offset: 7196, length: 4, name: note, id: n4}
   - {type: punctuation, offset: 7198, content: /, id: KR1a0115_krp_001-bkkpn11}
   - {type: punctuation, offset: 7200, content: ), id: KR1a0115_krp_001-bkkpn12}
   - {type: 'kr:newline', offset: 7200, content: '
@@ -3102,6 +3106,7 @@ markers:
   - {type: line-break, offset: 8216, content: '', id: KR1a0115_WYG_001-34a03}
   - {type: 'kr:non-cjk', offset: 8216, content: ䷄, id: KR1a0115_krp_001-bkkkrnonc5}
   - {type: punctuation, offset: 8216, content: (, id: KR1a0115_krp_001-bkkpn13}
+  - {type: voice, offset: 8216, length: 4, name: note, id: n5}
   - {type: punctuation, offset: 8218, content: /, id: KR1a0115_krp_001-bkkpn14}
   - {type: punctuation, offset: 8220, content: ), id: KR1a0115_krp_001-bkkpn15}
   - {type: 'kr:newline', offset: 8220, content: '
@@ -3424,6 +3429,7 @@ markers:
   - {type: line-break, offset: 9053, content: '', id: KR1a0115_WYG_001-37b03}
   - {type: 'kr:non-cjk', offset: 9053, content: ䷅, id: KR1a0115_krp_001-bkkkrnonc6}
   - {type: punctuation, offset: 9053, content: (, id: KR1a0115_krp_001-bkkpn16}
+  - {type: voice, offset: 9053, length: 4, name: note, id: n6}
   - {type: punctuation, offset: 9055, content: /, id: KR1a0115_krp_001-bkkpn17}
   - {type: punctuation, offset: 9057, content: ), id: KR1a0115_krp_001-bkkpn18}
   - {type: 'kr:newline', offset: 9057, content: '
@@ -3797,6 +3803,7 @@ markers:
   - {type: line-break, offset: 10063, content: '', id: KR1a0115_WYG_001-41b04}
   - {type: 'kr:non-cjk', offset: 10063, content: ䷆, id: KR1a0115_krp_001-bkkkrnonc7}
   - {type: punctuation, offset: 10063, content: (, id: KR1a0115_krp_001-bkkpn19}
+  - {type: voice, offset: 10063, length: 4, name: note, id: n7}
   - {type: punctuation, offset: 10065, content: /, id: KR1a0115_krp_001-bkkpn20}
   - {type: punctuation, offset: 10067, content: ), id: KR1a0115_krp_001-bkkpn21}
   - {type: 'kr:newline', offset: 10067, content: '
@@ -4177,4 +4184,4 @@ markers:
 
       ', id: KR1a0115_krp_001-bkkkrnewl809}
   back: []
-hash: sha256:d34524784cd123756f8c5296553218f531da89b8b5fb82eed82d279b83bf9ac0
+hash: sha256:d3c06390fa3dddbedb432435bc002150aa1f0d87ce8a6a352383d4e100f8a01e
